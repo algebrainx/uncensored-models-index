@@ -1,0 +1,2279 @@
+[
+ {
+  "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+  "downloads": 17052958,
+  "likes": 4773,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
+ },
+ {
+  "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+  "downloads": 10090258,
+  "likes": 1768,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF"
+ },
+ {
+  "id": "OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF",
+  "downloads": 8505392,
+  "likes": 697,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF"
+ },
+ {
+  "id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+  "downloads": 6374326,
+  "likes": 1408,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF"
+ },
+ {
+  "id": "0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
+  "downloads": 5667045,
+  "likes": 1065,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "text-generation",
+  "url": "https://huggingface.co/0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF"
+ },
+ {
+  "id": "huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF",
+  "downloads": 5647831,
+  "likes": 2965,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF"
+ },
+ {
+  "id": "synthetic0x/Qwen4-35B-A3B-Heretic-GGUF",
+  "downloads": 5467322,
+  "likes": 356,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/synthetic0x/Qwen4-35B-A3B-Heretic-GGUF"
+ },
+ {
+  "id": "huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
+  "downloads": 3552004,
+  "likes": 826,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF"
+ },
+ {
+  "id": "SC117/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF",
+  "downloads": 3422688,
+  "likes": 1136,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/SC117/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF"
+ },
+ {
+  "id": "dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF",
+  "downloads": 3279415,
+  "likes": 620,
+  "license": "other",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF"
+ },
+ {
+  "id": "DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF",
+  "downloads": 3151376,
+  "likes": 3882,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF"
+ },
+ {
+  "id": "mradermacher/Ornith-1.5-9B-uncensored-GGUF",
+  "downloads": 2837570,
+  "likes": 317,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/mradermacher/Ornith-1.5-9B-uncensored-GGUF"
+ },
+ {
+  "id": "OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF",
+  "downloads": 2792259,
+  "likes": 664,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "text-generation",
+  "url": "https://huggingface.co/OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF"
+ },
+ {
+  "id": "JonathanColetti/Qwen3.8-27B-Uncensored-GGUF",
+  "downloads": 2231463,
+  "likes": 2120,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "text-generation",
+  "url": "https://huggingface.co/JonathanColetti/Qwen3.8-27B-Uncensored-GGUF"
+ },
+ {
+  "id": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+  "downloads": 2160199,
+  "likes": 853,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF"
+ },
+ {
+  "id": "DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF",
+  "downloads": 2000434,
+  "likes": 1998,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF"
+ },
+ {
+  "id": "HauhauCS/Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive",
+  "downloads": 1957711,
+  "likes": 4248,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/HauhauCS/Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive"
+ },
+ {
+  "id": "AtomicChat/LFM2.5-24B-A2B-Uncensored-GGUF",
+  "downloads": 1911306,
+  "likes": 98,
+  "license": "other",
+  "format": "GGUF",
+  "task": "text-generation",
+  "url": "https://huggingface.co/AtomicChat/LFM2.5-24B-A2B-Uncensored-GGUF"
+ },
+ {
+  "id": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
+  "downloads": 1787501,
+  "likes": 2181,
+  "license": "other",
+  "format": "GGUF",
+  "task": "text-to-image",
+  "url": "https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized"
+ },
+ {
+  "id": "jegreene/Swift-1.5-Qwen3.8-27B-heretic-GSQ-RCO-GGUF",
+  "downloads": 1643936,
+  "likes": 40,
+  "license": "other",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/jegreene/Swift-1.5-Qwen3.8-27B-heretic-GSQ-RCO-GGUF"
+ },
+ {
+  "id": "bartowski/OpenUncensored_Qwen4-35B-A3B-Uncensored-GGUF",
+  "downloads": 1615053,
+  "likes": 44,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/bartowski/OpenUncensored_Qwen4-35B-A3B-Uncensored-GGUF"
+ },
+ {
+  "id": "huihui-ai/Huihui-Qwen3.8-Flash-Next-abliterated-v2-GGUF",
+  "downloads": 1531771,
+  "likes": 388,
+  "license": "other",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.8-Flash-Next-abliterated-v2-GGUF"
+ },
+ {
+  "id": "HauhauCS/Qwen3.8-27B-Uncensored-HauhauCS-Aggressive-MTP-GGUF",
+  "downloads": 1384335,
+  "likes": 2514,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/HauhauCS/Qwen3.8-27B-Uncensored-HauhauCS-Aggressive-MTP-GGUF"
+ },
+ {
+  "id": "SC117/Qwen4-35B-A3B-abliterated-Basalt",
+  "downloads": 1354337,
+  "likes": 161,
+  "license": "apache-2.0",
+  "format": "other",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-Basalt"
+ },
+ {
+  "id": "ttindall/Qwen3.8-27B-Defiance-Uncensored-MTP-GGUF",
+  "downloads": 1334645,
+  "likes": 227,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/ttindall/Qwen3.8-27B-Defiance-Uncensored-MTP-GGUF"
+ },
+ {
+  "id": "mradermacher/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-GGUF",
+  "downloads": 1330029,
+  "likes": 440,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/mradermacher/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-GGUF"
+ },
+ {
+  "id": "spellbreak/Qwen4-35B-A3B-uncensored-GGUF",
+  "downloads": 1235868,
+  "likes": 62,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/spellbreak/Qwen4-35B-A3B-uncensored-GGUF"
+ },
+ {
+  "id": "mradermacher/DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic-GGUF",
+  "downloads": 1148753,
+  "likes": 802,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/mradermacher/DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic-GGUF"
+ },
+ {
+  "id": "SC117/Qwen4-35B-A3B-abliterated-Strata",
+  "downloads": 1138949,
+  "likes": 836,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-Strata"
+ },
+ {
+  "id": "SC117/Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF",
+  "downloads": 1118163,
+  "likes": 222,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "text-generation",
+  "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF"
+ },
+ {
+  "id": "huihui-ai/Huihui-DeepSeek-V4-Flash-abliterated-ds4-GGUF",
+  "downloads": 1039065,
+  "likes": 192,
+  "license": "mit",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/huihui-ai/Huihui-DeepSeek-V4-Flash-abliterated-ds4-GGUF"
+ },
+ {
+  "id": "HauhauCS/Qwen3.5-9B-Uncensored-HauhauCS-Aggressive",
+  "downloads": 1031820,
+  "likes": 2775,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/HauhauCS/Qwen3.5-9B-Uncensored-HauhauCS-Aggressive"
+ },
+ {
+  "id": "AtomicChat/MiniCPM-V-4.7-35B-A3B-Uncensored-GGUF",
+  "downloads": 986839,
+  "likes": 64,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/AtomicChat/MiniCPM-V-4.7-35B-A3B-Uncensored-GGUF"
+ },
+ {
+  "id": "HauhauCS/Qwen4-35B-A3B-Uncensored-HauhauCS-Balanced",
+  "downloads": 851030,
+  "likes": 301,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/HauhauCS/Qwen4-35B-A3B-Uncensored-HauhauCS-Balanced"
+ },
+ {
+  "id": "HauhauCS/Gemma4-12B-QAT-Uncensored-HauhauCS-Balanced",
+  "downloads": 814058,
+  "likes": 688,
+  "license": "gemma",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/HauhauCS/Gemma4-12B-QAT-Uncensored-HauhauCS-Balanced"
+ },
+ {
+  "id": "philbert440/Qwen3.8-27B-Uncensored-Cyber-GGUF",
+  "downloads": 813591,
+  "likes": 93,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/philbert440/Qwen3.8-27B-Uncensored-Cyber-GGUF"
+ },
+ {
+  "id": "soyaakinohara/Spark-X2.5-4B-Heretic-jp-gguf",
+  "downloads": 810756,
+  "likes": 25,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "text-generation",
+  "url": "https://huggingface.co/soyaakinohara/Spark-X2.5-4B-Heretic-jp-gguf"
+ },
+ {
+  "id": "Shockem/Qwen4-35B-A3B-Uncensored-NVFP4-Basalt",
+  "downloads": 781422,
+  "likes": 81,
+  "license": "apache-2.0",
+  "format": "other",
+  "task": "",
+  "url": "https://huggingface.co/Shockem/Qwen4-35B-A3B-Uncensored-NVFP4-Basalt"
+ },
+ {
+  "id": "agentionai/Qwen3.8-Flash-Next-Gyro-abliterated-Huihui-GGUF",
+  "downloads": 775783,
+  "likes": 112,
+  "license": "other",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/agentionai/Qwen3.8-Flash-Next-Gyro-abliterated-Huihui-GGUF"
+ },
+ {
+  "id": "HauhauCS/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive",
+  "downloads": 754842,
+  "likes": 1756,
+  "license": "gemma",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/HauhauCS/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive"
+ },
+ {
+  "id": "llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF",
+  "downloads": 751167,
+  "likes": 30,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "text-generation",
+  "url": "https://huggingface.co/llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF"
+ },
+ {
+  "id": "Kujirachan/Qwen4-35B-A3B-CHiPS-Abliterated-GGUF",
+  "downloads": 750235,
+  "likes": 123,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "text-generation",
+  "url": "https://huggingface.co/Kujirachan/Qwen4-35B-A3B-CHiPS-Abliterated-GGUF"
+ },
+ {
+  "id": "Kujirachan/Underdog-Saluki-27B-1.0-MTP-Abliterated-GGUF",
+  "downloads": 747961,
+  "likes": 70,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "text-generation",
+  "url": "https://huggingface.co/Kujirachan/Underdog-Saluki-27B-1.0-MTP-Abliterated-GGUF"
+ },
+ {
+  "id": "mradermacher/Huihui-Qwen3.5-9B-abliterated-GGUF",
+  "downloads": 708211,
+  "likes": 170,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/mradermacher/Huihui-Qwen3.5-9B-abliterated-GGUF"
+ },
+ {
+  "id": "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+  "downloads": 705002,
+  "likes": 813,
+  "license": "mit",
+  "format": "GGUF",
+  "task": "text-generation",
+  "url": "https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF"
+ },
+ {
+  "id": "mradermacher/Qwen3.8-9B-Distill-uncensored-heretic-GGUF",
+  "downloads": 680389,
+  "likes": 62,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/mradermacher/Qwen3.8-9B-Distill-uncensored-heretic-GGUF"
+ },
+ {
+  "id": "HauhauCS/Gemma4-26B-A4B-QAT-Uncensored-HauhauCS-Balanced-MTP",
+  "downloads": 606494,
+  "likes": 439,
+  "license": "gemma",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/HauhauCS/Gemma4-26B-A4B-QAT-Uncensored-HauhauCS-Balanced-MTP"
+ },
+ {
+  "id": "klee100/Qwen3.8-Flash-Next-Uncensored-Basalt",
+  "downloads": 604859,
+  "likes": 26,
+  "license": "other",
+  "format": "other",
+  "task": "",
+  "url": "https://huggingface.co/klee100/Qwen3.8-Flash-Next-Uncensored-Basalt"
+ },
+ {
+  "id": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+  "downloads": 568360,
+  "likes": 1928,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "text-generation",
+  "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF"
+ },
+ {
+  "id": "master-is-six/Qwen4-35B-A3B-RP-Uncensored-GGUF",
+  "downloads": 551085,
+  "likes": 30,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/master-is-six/Qwen4-35B-A3B-RP-Uncensored-GGUF"
+ },
+ {
+  "id": "therickcain/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
+  "downloads": 542965,
+  "likes": 2,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "text-generation",
+  "url": "https://huggingface.co/therickcain/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF"
+ },
+ {
+  "id": "AtomicChat/Qwen-Image-2.1-Turbo-Uncensored-GGUF",
+  "downloads": 539107,
+  "likes": 986,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "text-to-image",
+  "url": "https://huggingface.co/AtomicChat/Qwen-Image-2.1-Turbo-Uncensored-GGUF"
+ },
+ {
+  "id": "huihui-ai/Huihui-Qwen3.6-35B-A3B-abliterated-MTP-GGUF",
+  "downloads": 535035,
+  "likes": 184,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.6-35B-A3B-abliterated-MTP-GGUF"
+ },
+ {
+  "id": "huihui-ai/Huihui-GLM-5.3-Flash-abliterated-GGUF",
+  "downloads": 525486,
+  "likes": 560,
+  "license": "mit",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/huihui-ai/Huihui-GLM-5.3-Flash-abliterated-GGUF"
+ },
+ {
+  "id": "AtomicChat/NemoChonk-Nano-95B-A7B-Uncensored-GGUF",
+  "downloads": 519414,
+  "likes": 198,
+  "license": "other",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/AtomicChat/NemoChonk-Nano-95B-A7B-Uncensored-GGUF"
+ },
+ {
+  "id": "Cdfee/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
+  "downloads": 518627,
+  "likes": 1,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "text-generation",
+  "url": "https://huggingface.co/Cdfee/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF"
+ },
+ {
+  "id": "Muyuxiao/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
+  "downloads": 500200,
+  "likes": 0,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "text-generation",
+  "url": "https://huggingface.co/Muyuxiao/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF"
+ },
+ {
+  "id": "cyjin-yl/Qwen3.8-27B-Uncensored-Cyber-agentic-imatrix-GGUF",
+  "downloads": 494614,
+  "likes": 272,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/cyjin-yl/Qwen3.8-27B-Uncensored-Cyber-agentic-imatrix-GGUF"
+ },
+ {
+  "id": "Abiray/Qwen4-35B-A3B-Uncensored-abliterated-i1-GGUF",
+  "downloads": 479293,
+  "likes": 44,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/Abiray/Qwen4-35B-A3B-Uncensored-abliterated-i1-GGUF"
+ },
+ {
+  "id": "xannie1/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
+  "downloads": 440986,
+  "likes": 2,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "text-generation",
+  "url": "https://huggingface.co/xannie1/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF"
+ },
+ {
+  "id": "OS-Software/Swift-Qwen4-35B-A3B-Uncensored-Heretic-GGUF",
+  "downloads": 417638,
+  "likes": 61,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "text-generation",
+  "url": "https://huggingface.co/OS-Software/Swift-Qwen4-35B-A3B-Uncensored-Heretic-GGUF"
+ },
+ {
+  "id": "alesha-pro/Qwen4-35B-A3B-GSQ-RCO-Uncensored-GGUF",
+  "downloads": 417218,
+  "likes": 417,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "text-generation",
+  "url": "https://huggingface.co/alesha-pro/Qwen4-35B-A3B-GSQ-RCO-Uncensored-GGUF"
+ },
+ {
+  "id": "HauhauCS/Qwen3.5-4B-Uncensored-HauhauCS-Aggressive",
+  "downloads": 416246,
+  "likes": 970,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/HauhauCS/Qwen3.5-4B-Uncensored-HauhauCS-Aggressive"
+ },
+ {
+  "id": "DavidAU/Qwen3.6-27B-Fable-Fusion-711-Uncensored-Heretic-NM-DAU-NEO-MAX-MTP-GGUF",
+  "downloads": 414910,
+  "likes": 2453,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/DavidAU/Qwen3.6-27B-Fable-Fusion-711-Uncensored-Heretic-NM-DAU-NEO-MAX-MTP-GGUF"
+ },
+ {
+  "id": "AtomicChat/LFM3-1.7B-Uncensored-GGUF",
+  "downloads": 388557,
+  "likes": 424,
+  "license": "other",
+  "format": "GGUF",
+  "task": "text-generation",
+  "url": "https://huggingface.co/AtomicChat/LFM3-1.7B-Uncensored-GGUF"
+ },
+ {
+  "id": "Shockem/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-IQ3_S-Q8PLE-Basalt",
+  "downloads": 383625,
+  "likes": 20,
+  "license": "other",
+  "format": "other",
+  "task": "",
+  "url": "https://huggingface.co/Shockem/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-IQ3_S-Q8PLE-Basalt"
+ },
+ {
+  "id": "huihui-ai/Huihui-DeepSeek-V4-Flash-0731-abliterated-GGUF",
+  "downloads": 383040,
+  "likes": 255,
+  "license": "mit",
+  "format": "GGUF",
+  "task": "text-generation",
+  "url": "https://huggingface.co/huihui-ai/Huihui-DeepSeek-V4-Flash-0731-abliterated-GGUF"
+ },
+ {
+  "id": "mradermacher/Huihui-Qwen3.5-4B-abliterated-GGUF",
+  "downloads": 380465,
+  "likes": 77,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/mradermacher/Huihui-Qwen3.5-4B-abliterated-GGUF"
+ },
+ {
+  "id": "FangZhangTNS/Qwen3.8-Flash-Next-REAP-Pruned-Abliterated-ZH-Writing-RP-V2-GGUF",
+  "downloads": 360182,
+  "likes": 22,
+  "license": "other",
+  "format": "GGUF",
+  "task": "text-generation",
+  "url": "https://huggingface.co/FangZhangTNS/Qwen3.8-Flash-Next-REAP-Pruned-Abliterated-ZH-Writing-RP-V2-GGUF"
+ },
+ {
+  "id": "AtomicChat/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-GGUF",
+  "downloads": 343970,
+  "likes": 755,
+  "license": "mit",
+  "format": "GGUF",
+  "task": "text-generation",
+  "url": "https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-GGUF"
+ },
+ {
+  "id": "llmfan46/gemma-4-26B-A4B-it-ultra-uncensored-heretic-GGUF",
+  "downloads": 333589,
+  "likes": 235,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/llmfan46/gemma-4-26B-A4B-it-ultra-uncensored-heretic-GGUF"
+ },
+ {
+  "id": "huihui-ai/Huihui-DeepSeek-V4.1-Flash-1017-abliterated-GGUF",
+  "downloads": 326057,
+  "likes": 351,
+  "license": "mit",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/huihui-ai/Huihui-DeepSeek-V4.1-Flash-1017-abliterated-GGUF"
+ },
+ {
+  "id": "miaomiao1233/Qwen4-35B-A3B-Uncensored-Q8-GGUF",
+  "downloads": 310026,
+  "likes": 25,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/miaomiao1233/Qwen4-35B-A3B-Uncensored-Q8-GGUF"
+ },
+ {
+  "id": "lenalibon/Meta-Llama-3-8B-Instruct-heretic-mlabonne",
+  "downloads": 290414,
+  "likes": 0,
+  "license": "llama3",
+  "format": "safetensors",
+  "task": "text-generation",
+  "url": "https://huggingface.co/lenalibon/Meta-Llama-3-8B-Instruct-heretic-mlabonne"
+ },
+ {
+  "id": "da-z/Qwen4-35B-A3B-Uncensored-NVFP4-Basalt",
+  "downloads": 290194,
+  "likes": 10,
+  "license": "apache-2.0",
+  "format": "other",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/da-z/Qwen4-35B-A3B-Uncensored-NVFP4-Basalt"
+ },
+ {
+  "id": "SC117/Swift-1.5-Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF",
+  "downloads": 284768,
+  "likes": 205,
+  "license": "other",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/SC117/Swift-1.5-Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF"
+ },
+ {
+  "id": "llmfan46/gemma-4-E4B-it-ultra-uncensored-heretic-GGUF",
+  "downloads": 280052,
+  "likes": 431,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "any-to-any",
+  "url": "https://huggingface.co/llmfan46/gemma-4-E4B-it-ultra-uncensored-heretic-GGUF"
+ },
+ {
+  "id": "Noctaluna/Noct-Q-Uncensored-Qwen-Image-2.1",
+  "downloads": 278298,
+  "likes": 881,
+  "license": "other",
+  "format": "other",
+  "task": "text-to-image",
+  "url": "https://huggingface.co/Noctaluna/Noct-Q-Uncensored-Qwen-Image-2.1"
+ },
+ {
+  "id": "ChrisColeTech/LTX-2.5-uncensored-v1.1-FP8",
+  "downloads": 275431,
+  "likes": 357,
+  "license": "unknown",
+  "format": "GGUF",
+  "task": "text-to-video",
+  "url": "https://huggingface.co/ChrisColeTech/LTX-2.5-uncensored-v1.1-FP8"
+ },
+ {
+  "id": "culturerevolt/gemma-4-12b-heretic-abliterated-GGUF",
+  "downloads": 273076,
+  "likes": 141,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "text-generation",
+  "url": "https://huggingface.co/culturerevolt/gemma-4-12b-heretic-abliterated-GGUF"
+ },
+ {
+  "id": "Abiray/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF",
+  "downloads": 270823,
+  "likes": 66,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/Abiray/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF"
+ },
+ {
+  "id": "Abiray/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-IQ2_XXS-GGUF",
+  "downloads": 270039,
+  "likes": 160,
+  "license": "mit",
+  "format": "GGUF",
+  "task": "text-generation",
+  "url": "https://huggingface.co/Abiray/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-IQ2_XXS-GGUF"
+ },
+ {
+  "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GSQ-RCO-GGUF",
+  "downloads": 269374,
+  "likes": 66,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "text-generation",
+  "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GSQ-RCO-GGUF"
+ },
+ {
+  "id": "mradermacher/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-i1-GGUF",
+  "downloads": 264352,
+  "likes": 85,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/mradermacher/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-i1-GGUF"
+ },
+ {
+  "id": "yanauto/Qwen4-35B-A3B-Heretic",
+  "downloads": 252426,
+  "likes": 17,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/yanauto/Qwen4-35B-A3B-Heretic"
+ },
+ {
+  "id": "Abiray/Inkling-2-Mini-Uncensored-GGUF",
+  "downloads": 251656,
+  "likes": 39,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/Abiray/Inkling-2-Mini-Uncensored-GGUF"
+ },
+ {
+  "id": "jimmy31chen/RVN-Qwen3.8-Flash-Next-Abliterated-Uncensored-IQ3_S-Strata",
+  "downloads": 249039,
+  "likes": 73,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "text-generation",
+  "url": "https://huggingface.co/jimmy31chen/RVN-Qwen3.8-Flash-Next-Abliterated-Uncensored-IQ3_S-Strata"
+ },
+ {
+  "id": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-LoRA-v0.1",
+  "downloads": 247321,
+  "likes": 219,
+  "license": "other",
+  "format": "safetensors",
+  "task": "text-to-image",
+  "url": "https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-LoRA-v0.1"
+ },
+ {
+  "id": "mradermacher/gpt-oss-120b-abliterated-i1-GGUF",
+  "downloads": 244145,
+  "likes": 14,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/mradermacher/gpt-oss-120b-abliterated-i1-GGUF"
+ },
+ {
+  "id": "mradermacher/Qwen2.5-7B-Instruct-abliterated-i1-GGUF",
+  "downloads": 242603,
+  "likes": 3,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/mradermacher/Qwen2.5-7B-Instruct-abliterated-i1-GGUF"
+ },
+ {
+  "id": "mradermacher/Qwen3-235B-A22B-abliterated-i1-GGUF",
+  "downloads": 241385,
+  "likes": 7,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/mradermacher/Qwen3-235B-A22B-abliterated-i1-GGUF"
+ },
+ {
+  "id": "Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-GGUF",
+  "downloads": 239871,
+  "likes": 188,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "text-generation",
+  "url": "https://huggingface.co/Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-GGUF"
+ },
+ {
+  "id": "alesha-pro/Qwen3.8-Flash-Next-abliterated-GSQ-RCO-Strata-GGUF",
+  "downloads": 233654,
+  "likes": 303,
+  "license": "other",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/alesha-pro/Qwen3.8-Flash-Next-abliterated-GSQ-RCO-Strata-GGUF"
+ },
+ {
+  "id": "huihui-ai/Qwen2.5-VL-7B-Instruct-abliterated",
+  "downloads": 233414,
+  "likes": 74,
+  "license": "apache-2.0",
+  "format": "safetensors",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/huihui-ai/Qwen2.5-VL-7B-Instruct-abliterated"
+ },
+ {
+  "id": "mradermacher/gemma-4-31B-it-ARA-heretic-GGUF",
+  "downloads": 227310,
+  "likes": 280,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/mradermacher/gemma-4-31B-it-ARA-heretic-GGUF"
+ },
+ {
+  "id": "orcarouter/Qwen3.8-Flash-Next-Uncensored-GGUF",
+  "downloads": 224255,
+  "likes": 1753,
+  "license": "other",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/orcarouter/Qwen3.8-Flash-Next-Uncensored-GGUF"
+ },
+ {
+  "id": "dongfangshuo/Qwen4-35B-A3B-Uncensored-Abliterated-GGUF",
+  "downloads": 220197,
+  "likes": 19,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/dongfangshuo/Qwen4-35B-A3B-Uncensored-Abliterated-GGUF"
+ },
+ {
+  "id": "huihui-ai/Huihui-Inkling-2-Mini-abliterated-GGUF",
+  "downloads": 219376,
+  "likes": 84,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/huihui-ai/Huihui-Inkling-2-Mini-abliterated-GGUF"
+ },
+ {
+  "id": "etemiz/DeepSeek-V4.1-Flash-1214-uncensored-GGUF",
+  "downloads": 211793,
+  "likes": 2,
+  "license": "mit",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/etemiz/DeepSeek-V4.1-Flash-1214-uncensored-GGUF"
+ },
+ {
+  "id": "Quat3rnion/Qwen4-35B-A3B-abliterated-GGUF",
+  "downloads": 204164,
+  "likes": 5,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/Quat3rnion/Qwen4-35B-A3B-abliterated-GGUF"
+ },
+ {
+  "id": "DavidAU/Qwen3.8-27B-Ultimate-Heretic-Uncensored-Turbo-Brilliance-V2.0-50x-NEO-GGUF",
+  "downloads": 202543,
+  "likes": 219,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/DavidAU/Qwen3.8-27B-Ultimate-Heretic-Uncensored-Turbo-Brilliance-V2.0-50x-NEO-GGUF"
+ },
+ {
+  "id": "Shockem/Qwen4-35B-A3B-Abliterated-NVFP4-Basalt",
+  "downloads": 201998,
+  "likes": 37,
+  "license": "apache-2.0",
+  "format": "other",
+  "task": "",
+  "url": "https://huggingface.co/Shockem/Qwen4-35B-A3B-Abliterated-NVFP4-Basalt"
+ },
+ {
+  "id": "HauhauCS/Gemma4-26B-A4B-Uncensored-HauhauCS-Balanced",
+  "downloads": 198783,
+  "likes": 350,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/HauhauCS/Gemma4-26B-A4B-Uncensored-HauhauCS-Balanced"
+ },
+ {
+  "id": "slevinw/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
+  "downloads": 191476,
+  "likes": 1,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "text-generation",
+  "url": "https://huggingface.co/slevinw/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF"
+ },
+ {
+  "id": "llmfan46/gemma-4-31B-it-uncensored-heretic-v1-GGUF",
+  "downloads": 188956,
+  "likes": 227,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/llmfan46/gemma-4-31B-it-uncensored-heretic-v1-GGUF"
+ },
+ {
+  "id": "soyaakinohara/Qwen4-35B-A3B-Uncensored-ja-fixed-MXFP4-GGUF",
+  "downloads": 187911,
+  "likes": 123,
+  "license": "other",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/soyaakinohara/Qwen4-35B-A3B-Uncensored-ja-fixed-MXFP4-GGUF"
+ },
+ {
+  "id": "Ryn1998/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
+  "downloads": 186846,
+  "likes": 21,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "text-generation",
+  "url": "https://huggingface.co/Ryn1998/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF"
+ },
+ {
+  "id": "HauhauCS/Qwen3.5-35B-A3B-Uncensored-HauhauCS-Aggressive",
+  "downloads": 185032,
+  "likes": 1547,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/HauhauCS/Qwen3.5-35B-A3B-Uncensored-HauhauCS-Aggressive"
+ },
+ {
+  "id": "orcarouter/DeepSeek-V4.1-Flash-1017-abliterated-GGUF",
+  "downloads": 184840,
+  "likes": 681,
+  "license": "mit",
+  "format": "GGUF",
+  "task": "text-generation",
+  "url": "https://huggingface.co/orcarouter/DeepSeek-V4.1-Flash-1017-abliterated-GGUF"
+ },
+ {
+  "id": "llmfan46/Qwen3.6-35B-A3B-uncensored-heretic-Native-MTP-Preserved-GGUF",
+  "downloads": 180735,
+  "likes": 175,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/llmfan46/Qwen3.6-35B-A3B-uncensored-heretic-Native-MTP-Preserved-GGUF"
+ },
+ {
+  "id": "huihui-ai/Huihui-Qwen3.8-Flash-Next-abliterated-GGUF",
+  "downloads": 180072,
+  "likes": 227,
+  "license": "other",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.8-Flash-Next-abliterated-GGUF"
+ },
+ {
+  "id": "DavidAU/Inkling-2-Mini-26B-Heretic-Uncensored-Turbo-Brilliance-V2.0-50X-NEO-GGUF",
+  "downloads": 179853,
+  "likes": 82,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/DavidAU/Inkling-2-Mini-26B-Heretic-Uncensored-Turbo-Brilliance-V2.0-50X-NEO-GGUF"
+ },
+ {
+  "id": "DavidAU/Qwen3.8-Flash-Next-Abliterated-Uncensored-Turbo-Brilliance-V2.0-50x-GSQ-RCO-GGUF",
+  "downloads": 175107,
+  "likes": 264,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/DavidAU/Qwen3.8-Flash-Next-Abliterated-Uncensored-Turbo-Brilliance-V2.0-50x-GSQ-RCO-GGUF"
+ },
+ {
+  "id": "IsValorum/Qwen3.8-35B-A3B-Distill-MTP-APEX-I-MiniPlus-V2.1-Abliterated-GGUF",
+  "downloads": 174684,
+  "likes": 93,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "text-generation",
+  "url": "https://huggingface.co/IsValorum/Qwen3.8-35B-A3B-Distill-MTP-APEX-I-MiniPlus-V2.1-Abliterated-GGUF"
+ },
+ {
+  "id": "bartowski/orcarouter_Qwen3.8-27B-Uncensored-GGUF",
+  "downloads": 173861,
+  "likes": 81,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/bartowski/orcarouter_Qwen3.8-27B-Uncensored-GGUF"
+ },
+ {
+  "id": "AtomicChat/Ternary-Bonsai-2.5-27B-Uncensored-GGUF",
+  "downloads": 171701,
+  "likes": 247,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "text-generation",
+  "url": "https://huggingface.co/AtomicChat/Ternary-Bonsai-2.5-27B-Uncensored-GGUF"
+ },
+ {
+  "id": "aimeri/Qwen4-35B-A3B-heretic-uncensored-GGUF",
+  "downloads": 171256,
+  "likes": 2,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/aimeri/Qwen4-35B-A3B-heretic-uncensored-GGUF"
+ },
+ {
+  "id": "mrfakename/Muse-Glimmer-1.5-30B-abliterated-GGUF",
+  "downloads": 170940,
+  "likes": 18,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/mrfakename/Muse-Glimmer-1.5-30B-abliterated-GGUF"
+ },
+ {
+  "id": "aimlapi/Qwen4-35B-A3B-Uncensored-Abliterated-GSQ-RCO-GGUF",
+  "downloads": 166636,
+  "likes": 212,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "text-generation",
+  "url": "https://huggingface.co/aimlapi/Qwen4-35B-A3B-Uncensored-Abliterated-GSQ-RCO-GGUF"
+ },
+ {
+  "id": "shoemoney/qwen4-35b-a3b-shoemoney-ai-gguf-uncensored-nsfw",
+  "downloads": 163034,
+  "likes": 16,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "text-generation",
+  "url": "https://huggingface.co/shoemoney/qwen4-35b-a3b-shoemoney-ai-gguf-uncensored-nsfw"
+ },
+ {
+  "id": "DavidAU/Qwen3.6-40B-Claude-4.6-Opus-Deckard-Heretic-Uncensored-Thinking-NEO-CODE-Di-IMatrix-MAX-GGUF",
+  "downloads": 161475,
+  "likes": 874,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/DavidAU/Qwen3.6-40B-Claude-4.6-Opus-Deckard-Heretic-Uncensored-Thinking-NEO-CODE-Di-IMatrix-MAX-GGUF"
+ },
+ {
+  "id": "bartowski/huihui-ai_Qwen3-Coder-Next-abliterated-GGUF",
+  "downloads": 159868,
+  "likes": 57,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "text-generation",
+  "url": "https://huggingface.co/bartowski/huihui-ai_Qwen3-Coder-Next-abliterated-GGUF"
+ },
+ {
+  "id": "mradermacher/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated-GGUF",
+  "downloads": 159860,
+  "likes": 19,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/mradermacher/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated-GGUF"
+ },
+ {
+  "id": "MouseWurX/Qwen4-35B-A3B-Uncensored-GGUF",
+  "downloads": 158650,
+  "likes": 12,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/MouseWurX/Qwen4-35B-A3B-Uncensored-GGUF"
+ },
+ {
+  "id": "Qwara/Qwen4-35B-A3B-Unsloth-abliterated-GGUF",
+  "downloads": 157876,
+  "likes": 12,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/Qwara/Qwen4-35B-A3B-Unsloth-abliterated-GGUF"
+ },
+ {
+  "id": "HauhauCS/Gemma-4-E2B-Uncensored-HauhauCS-Aggressive",
+  "downloads": 156164,
+  "likes": 417,
+  "license": "gemma",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/HauhauCS/Gemma-4-E2B-Uncensored-HauhauCS-Aggressive"
+ },
+ {
+  "id": "webmp3/Sakura-MiniMax-H3-Uncensored-GGUF",
+  "downloads": 155984,
+  "likes": 86,
+  "license": "other",
+  "format": "GGUF",
+  "task": "image-text-to-video",
+  "url": "https://huggingface.co/webmp3/Sakura-MiniMax-H3-Uncensored-GGUF"
+ },
+ {
+  "id": "mradermacher/Huihui-Qwen3.6-35B-A3B-abliterated-GGUF",
+  "downloads": 153125,
+  "likes": 18,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/mradermacher/Huihui-Qwen3.6-35B-A3B-abliterated-GGUF"
+ },
+ {
+  "id": "WaveCut/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-IQ2_XXS-NInfer-all",
+  "downloads": 150687,
+  "likes": 4,
+  "license": "mit",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/WaveCut/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-IQ2_XXS-NInfer-all"
+ },
+ {
+  "id": "KasugaiSakura/Qwen-Image-2.1-Uncensored-Abenzerps-GGUF",
+  "downloads": 148890,
+  "likes": 335,
+  "license": "other",
+  "format": "GGUF",
+  "task": "text-to-image",
+  "url": "https://huggingface.co/KasugaiSakura/Qwen-Image-2.1-Uncensored-Abenzerps-GGUF"
+ },
+ {
+  "id": "Thaurock-z/Qwen3.5-122B-A10B-abliterated-GGUF",
+  "downloads": 147678,
+  "likes": 2,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "text-generation",
+  "url": "https://huggingface.co/Thaurock-z/Qwen3.5-122B-A10B-abliterated-GGUF"
+ },
+ {
+  "id": "geoffsym/SC117_Qwen3.8-Flash-Next-GSQ-RCO-abliterated-basalt",
+  "downloads": 147406,
+  "likes": 4,
+  "license": "apache-2.0",
+  "format": "other",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/geoffsym/SC117_Qwen3.8-Flash-Next-GSQ-RCO-abliterated-basalt"
+ },
+ {
+  "id": "hletrd/Qwen4-35B-A3B-Uncensored-GGUF",
+  "downloads": 146224,
+  "likes": 1,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/hletrd/Qwen4-35B-A3B-Uncensored-GGUF"
+ },
+ {
+  "id": "mradermacher/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated-GGUF",
+  "downloads": 144551,
+  "likes": 42,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/mradermacher/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated-GGUF"
+ },
+ {
+  "id": "mradermacher/DeepSeek-V4.1-Flash-1017-Distill-Qwen-9B-Abliterated-i1-GGUF",
+  "downloads": 143902,
+  "likes": 6,
+  "license": "unknown",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/mradermacher/DeepSeek-V4.1-Flash-1017-Distill-Qwen-9B-Abliterated-i1-GGUF"
+ },
+ {
+  "id": "harvardok/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
+  "downloads": 143779,
+  "likes": 0,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "text-generation",
+  "url": "https://huggingface.co/harvardok/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF"
+ },
+ {
+  "id": "aimlapi/Muse-Glimmer-1.5-30B-Uncensored-Abliterated",
+  "downloads": 142486,
+  "likes": 154,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/aimlapi/Muse-Glimmer-1.5-30B-Uncensored-Abliterated"
+ },
+ {
+  "id": "mradermacher/Qwen3.8-Flash-Next-Uncensored-GGUF",
+  "downloads": 140005,
+  "likes": 29,
+  "license": "other",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/mradermacher/Qwen3.8-Flash-Next-Uncensored-GGUF"
+ },
+ {
+  "id": "mradermacher/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated-i1-GGUF",
+  "downloads": 139499,
+  "likes": 239,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/mradermacher/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated-i1-GGUF"
+ },
+ {
+  "id": "bartowski/huihui-ai_Qwen3-14B-abliterated-GGUF",
+  "downloads": 139491,
+  "likes": 43,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "text-generation",
+  "url": "https://huggingface.co/bartowski/huihui-ai_Qwen3-14B-abliterated-GGUF"
+ },
+ {
+  "id": "HauhauCS/Qwen3.5-122B-A10B-Uncensored-HauhauCS-Aggressive",
+  "downloads": 139047,
+  "likes": 203,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/HauhauCS/Qwen3.5-122B-A10B-Uncensored-HauhauCS-Aggressive"
+ },
+ {
+  "id": "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-DwarfStar-GGUF",
+  "downloads": 137720,
+  "likes": 3,
+  "license": "mit",
+  "format": "GGUF",
+  "task": "text-generation",
+  "url": "https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-DwarfStar-GGUF"
+ },
+ {
+  "id": "svpak/Qwen4-35B-A3B-Abliterated-STQ-2.25bpw-8GB-Basalt",
+  "downloads": 135709,
+  "likes": 5,
+  "license": "apache-2.0",
+  "format": "other",
+  "task": "text-generation",
+  "url": "https://huggingface.co/svpak/Qwen4-35B-A3B-Abliterated-STQ-2.25bpw-8GB-Basalt"
+ },
+ {
+  "id": "mradermacher/Qwen3.8-Flash-Next-Uncensored-i1-GGUF",
+  "downloads": 135666,
+  "likes": 45,
+  "license": "other",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/mradermacher/Qwen3.8-Flash-Next-Uncensored-i1-GGUF"
+ },
+ {
+  "id": "mradermacher/gemma-4-26B-A4B-it-ultra-uncensored-heretic-i1-GGUF",
+  "downloads": 135524,
+  "likes": 81,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/mradermacher/gemma-4-26B-A4B-it-ultra-uncensored-heretic-i1-GGUF"
+ },
+ {
+  "id": "mradermacher/Qwen3.6-35B-A3B-uncensored-heretic-i1-GGUF",
+  "downloads": 134787,
+  "likes": 19,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/mradermacher/Qwen3.6-35B-A3B-uncensored-heretic-i1-GGUF"
+ },
+ {
+  "id": "mradermacher/Huihui-Qwen3-8B-abliterated-v2-GGUF",
+  "downloads": 134276,
+  "likes": 40,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/mradermacher/Huihui-Qwen3-8B-abliterated-v2-GGUF"
+ },
+ {
+  "id": "Jimesarrice/Qwen4-35B-A3B-Uncensored-AD-Strata-IQ4_XS-HF",
+  "downloads": 134084,
+  "likes": 11,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/Jimesarrice/Qwen4-35B-A3B-Uncensored-AD-Strata-IQ4_XS-HF"
+ },
+ {
+  "id": "HauhauCS/Qwen3.5-2B-Uncensored-HauhauCS-Aggressive",
+  "downloads": 133716,
+  "likes": 208,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/HauhauCS/Qwen3.5-2B-Uncensored-HauhauCS-Aggressive"
+ },
+ {
+  "id": "mradermacher/Qwen3-VL-8B-Instruct-abliterated-GGUF",
+  "downloads": 133651,
+  "likes": 35,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/mradermacher/Qwen3-VL-8B-Instruct-abliterated-GGUF"
+ },
+ {
+  "id": "ChrisColeTech/qwen-image-edit-uncensored-GGUF",
+  "downloads": 133256,
+  "likes": 145,
+  "license": "unknown",
+  "format": "GGUF",
+  "task": "image-to-image",
+  "url": "https://huggingface.co/ChrisColeTech/qwen-image-edit-uncensored-GGUF"
+ },
+ {
+  "id": "kitaniai/Qwen4-35B-A3B-Uncensored-GGUF",
+  "downloads": 133101,
+  "likes": 24,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "text-generation",
+  "url": "https://huggingface.co/kitaniai/Qwen4-35B-A3B-Uncensored-GGUF"
+ },
+ {
+  "id": "mradermacher/DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic-i1-GGUF",
+  "downloads": 132283,
+  "likes": 24,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/mradermacher/DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic-i1-GGUF"
+ },
+ {
+  "id": "synthetic0x/NemoChonk-Nano-95B-A7B-Heretic-GGUF",
+  "downloads": 131949,
+  "likes": 17,
+  "license": "other",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/synthetic0x/NemoChonk-Nano-95B-A7B-Heretic-GGUF"
+ },
+ {
+  "id": "AEON-7/Ornith-1.0-35B-AEON-Ultimate-Uncensored-BF16",
+  "downloads": 131862,
+  "likes": 30,
+  "license": "mit",
+  "format": "safetensors",
+  "task": "text-generation",
+  "url": "https://huggingface.co/AEON-7/Ornith-1.0-35B-AEON-Ultimate-Uncensored-BF16"
+ },
+ {
+  "id": "sandpies/Qwen4-35B-A3B-Heretic-Calib-NVFP4-Basalt",
+  "downloads": 131706,
+  "likes": 8,
+  "license": "apache-2.0",
+  "format": "other",
+  "task": "",
+  "url": "https://huggingface.co/sandpies/Qwen4-35B-A3B-Heretic-Calib-NVFP4-Basalt"
+ },
+ {
+  "id": "Jaython/Qwen4-35B-A3B-FP8-Uncensored",
+  "downloads": 131684,
+  "likes": 14,
+  "license": "apache-2.0",
+  "format": "safetensors",
+  "task": "text-generation",
+  "url": "https://huggingface.co/Jaython/Qwen4-35B-A3B-FP8-Uncensored"
+ },
+ {
+  "id": "mradermacher/Qwen3.5-122B-A10B-abliterated-GGUF",
+  "downloads": 131458,
+  "likes": 2,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/mradermacher/Qwen3.5-122B-A10B-abliterated-GGUF"
+ },
+ {
+  "id": "audreyt/DeepSeek-V4.1-Flash-Abliterated-GGUF",
+  "downloads": 128307,
+  "likes": 18,
+  "license": "mit",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/audreyt/DeepSeek-V4.1-Flash-Abliterated-GGUF"
+ },
+ {
+  "id": "BoldingBuilds/Qwen4-35B-A3B-Abliterated-GGUF",
+  "downloads": 124790,
+  "likes": 1,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/BoldingBuilds/Qwen4-35B-A3B-Abliterated-GGUF"
+ },
+ {
+  "id": "llmfan46/Qwen3.6-35B-A3B-uncensored-heretic-GGUF",
+  "downloads": 124308,
+  "likes": 137,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/llmfan46/Qwen3.6-35B-A3B-uncensored-heretic-GGUF"
+ },
+ {
+  "id": "mradermacher/Qwen3.8-9B-Distill-uncensored-heretic-i1-GGUF",
+  "downloads": 123141,
+  "likes": 19,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/mradermacher/Qwen3.8-9B-Distill-uncensored-heretic-i1-GGUF"
+ },
+ {
+  "id": "OSMIA/OSM-IA-Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
+  "downloads": 122634,
+  "likes": 1,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "text-generation",
+  "url": "https://huggingface.co/OSMIA/OSM-IA-Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF"
+ },
+ {
+  "id": "mradermacher/DeepSeek-V4.1-Flash-1017-Distill-Qwen-9B-Abliterated-GGUF",
+  "downloads": 120694,
+  "likes": 2,
+  "license": "unknown",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/mradermacher/DeepSeek-V4.1-Flash-1017-Distill-Qwen-9B-Abliterated-GGUF"
+ },
+ {
+  "id": "synthetic0x/Muse-Glimmer-1.5-30B-Heretic-GGUF",
+  "downloads": 120069,
+  "likes": 11,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/synthetic0x/Muse-Glimmer-1.5-30B-Heretic-GGUF"
+ },
+ {
+  "id": "DavidAU/OpenAi-GPT-oss-20b-abliterated-uncensored-NEO-Imatrix-gguf",
+  "downloads": 119212,
+  "likes": 586,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "text-generation",
+  "url": "https://huggingface.co/DavidAU/OpenAi-GPT-oss-20b-abliterated-uncensored-NEO-Imatrix-gguf"
+ },
+ {
+  "id": "mrfakename/Hy4-flash-abliterated-GGUF",
+  "downloads": 117827,
+  "likes": 3,
+  "license": "other",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/mrfakename/Hy4-flash-abliterated-GGUF"
+ },
+ {
+  "id": "noctrex/Huihui-Qwen3-VL-8B-Instruct-abliterated-GGUF",
+  "downloads": 116082,
+  "likes": 31,
+  "license": "unknown",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/noctrex/Huihui-Qwen3-VL-8B-Instruct-abliterated-GGUF"
+ },
+ {
+  "id": "BenKDover/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
+  "downloads": 113081,
+  "likes": 0,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "text-generation",
+  "url": "https://huggingface.co/BenKDover/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF"
+ },
+ {
+  "id": "mradermacher/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated-i1-GGUF",
+  "downloads": 112523,
+  "likes": 14,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/mradermacher/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated-i1-GGUF"
+ },
+ {
+  "id": "L3Digital/NemoChonk-Nano-95B-A7B-Heretic-Basalt",
+  "downloads": 112418,
+  "likes": 9,
+  "license": "other",
+  "format": "other",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/L3Digital/NemoChonk-Nano-95B-A7B-Heretic-Basalt"
+ },
+ {
+  "id": "huihui-ai/Huihui-Qwen3.5-27B-abliterated",
+  "downloads": 111283,
+  "likes": 175,
+  "license": "apache-2.0",
+  "format": "safetensors",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.5-27B-abliterated"
+ },
+ {
+  "id": "Yakoja/DeepSeek-V4.1-Flash-Abliterated-GGUF",
+  "downloads": 110934,
+  "likes": 0,
+  "license": "mit",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/Yakoja/DeepSeek-V4.1-Flash-Abliterated-GGUF"
+ },
+ {
+  "id": "prem-research/DeepSeek-V4-Flash-0731-abliterated",
+  "downloads": 110113,
+  "likes": 12,
+  "license": "mit",
+  "format": "safetensors",
+  "task": "text-generation",
+  "url": "https://huggingface.co/prem-research/DeepSeek-V4-Flash-0731-abliterated"
+ },
+ {
+  "id": "CreeJee/Swift-Qwen4-35B-A3B-Heretic-Multilingual-Fix-Basalt",
+  "downloads": 110064,
+  "likes": 8,
+  "license": "apache-2.0",
+  "format": "other",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/CreeJee/Swift-Qwen4-35B-A3B-Heretic-Multilingual-Fix-Basalt"
+ },
+ {
+  "id": "PhillyLabs/KAT-Coder-V2.5-Dev-35B-A3B-ABLITERATED-UNCENSORED-PHILADELPHIA-CLASS",
+  "downloads": 109846,
+  "likes": 12,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "text-generation",
+  "url": "https://huggingface.co/PhillyLabs/KAT-Coder-V2.5-Dev-35B-A3B-ABLITERATED-UNCENSORED-PHILADELPHIA-CLASS"
+ },
+ {
+  "id": "noctrex/Huihui-Qwen3-VL-4B-Instruct-abliterated-GGUF",
+  "downloads": 109317,
+  "likes": 30,
+  "license": "unknown",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/noctrex/Huihui-Qwen3-VL-4B-Instruct-abliterated-GGUF"
+ },
+ {
+  "id": "mradermacher/Qwen3.5-122B-A10B-heretic-v2-GGUF",
+  "downloads": 107456,
+  "likes": 7,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/mradermacher/Qwen3.5-122B-A10B-heretic-v2-GGUF"
+ },
+ {
+  "id": "bartowski/Llama-3.3-70B-Instruct-abliterated-GGUF",
+  "downloads": 107284,
+  "likes": 46,
+  "license": "llama3.3",
+  "format": "GGUF",
+  "task": "text-generation",
+  "url": "https://huggingface.co/bartowski/Llama-3.3-70B-Instruct-abliterated-GGUF"
+ },
+ {
+  "id": "mradermacher/Huihui-Qwen3.6-35B-A3B-abliterated-i1-GGUF",
+  "downloads": 104690,
+  "likes": 18,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/mradermacher/Huihui-Qwen3.6-35B-A3B-abliterated-i1-GGUF"
+ },
+ {
+  "id": "aimeri/Qwen4-35B-A3B-heretic-GGUF",
+  "downloads": 102987,
+  "likes": 1,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/aimeri/Qwen4-35B-A3B-heretic-GGUF"
+ },
+ {
+  "id": "mradermacher/Huihui-Qwen3.5-2B-abliterated-GGUF",
+  "downloads": 102207,
+  "likes": 25,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/mradermacher/Huihui-Qwen3.5-2B-abliterated-GGUF"
+ },
+ {
+  "id": "bartowski/Qwen2.5-Coder-7B-Instruct-abliterated-GGUF",
+  "downloads": 101281,
+  "likes": 150,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "text-generation",
+  "url": "https://huggingface.co/bartowski/Qwen2.5-Coder-7B-Instruct-abliterated-GGUF"
+ },
+ {
+  "id": "raghualgt/Qwen4-35B-A3B-GSQ-RCO-IQ3_XXS-abliterated-Basalt",
+  "downloads": 100637,
+  "likes": 14,
+  "license": "apache-2.0",
+  "format": "other",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/raghualgt/Qwen4-35B-A3B-GSQ-RCO-IQ3_XXS-abliterated-Basalt"
+ },
+ {
+  "id": "huihui-ai/Huihui-Qwen3.8-27B-abliterated",
+  "downloads": 100471,
+  "likes": 937,
+  "license": "apache-2.0",
+  "format": "safetensors",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated"
+ },
+ {
+  "id": "Rioky/Mistral-Small-4-119B-2603-heretic-gguf",
+  "downloads": 99644,
+  "likes": 1,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/Rioky/Mistral-Small-4-119B-2603-heretic-gguf"
+ },
+ {
+  "id": "disillusioned/DeepSeek-V4.1-Flash-1214-abliterated-Basalt-128G",
+  "downloads": 98545,
+  "likes": 5,
+  "license": "mit",
+  "format": "other",
+  "task": "",
+  "url": "https://huggingface.co/disillusioned/DeepSeek-V4.1-Flash-1214-abliterated-Basalt-128G"
+ },
+ {
+  "id": "mradermacher/Heretic-Qwen3-VL-235B-A22B-Instruct-i1-GGUF",
+  "downloads": 98060,
+  "likes": 2,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/mradermacher/Heretic-Qwen3-VL-235B-A22B-Instruct-i1-GGUF"
+ },
+ {
+  "id": "gbuzhf/Qwen4-35B-A3B-UD-Q4_K_XL-abliterated-GGUF",
+  "downloads": 97228,
+  "likes": 18,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/gbuzhf/Qwen4-35B-A3B-UD-Q4_K_XL-abliterated-GGUF"
+ },
+ {
+  "id": "BennyDaBall/Qwen3-4b-Z-Image-Turbo-AbliteratedV1",
+  "downloads": 94932,
+  "likes": 171,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/BennyDaBall/Qwen3-4b-Z-Image-Turbo-AbliteratedV1"
+ },
+ {
+  "id": "huihui-ai/Huihui-CyberStrike-OffSec-35B-abliterated-GGUF",
+  "downloads": 93919,
+  "likes": 92,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "text-generation",
+  "url": "https://huggingface.co/huihui-ai/Huihui-CyberStrike-OffSec-35B-abliterated-GGUF"
+ },
+ {
+  "id": "mradermacher/Huihui-Qwen3.5-35B-A3B-abliterated-GGUF",
+  "downloads": 93343,
+  "likes": 22,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/mradermacher/Huihui-Qwen3.5-35B-A3B-abliterated-GGUF"
+ },
+ {
+  "id": "mradermacher/Qwen3.5-122B-A10B-abliterated-i1-GGUF",
+  "downloads": 92783,
+  "likes": 2,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/mradermacher/Qwen3.5-122B-A10B-abliterated-i1-GGUF"
+ },
+ {
+  "id": "fairy322/Total04-DeepSeek-R1-Distill-Llama-70B-heretic-i1-GGUF",
+  "downloads": 92213,
+  "likes": 0,
+  "license": "mit",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/fairy322/Total04-DeepSeek-R1-Distill-Llama-70B-heretic-i1-GGUF"
+ },
+ {
+  "id": "Thaurock-z/DeepSeek-R1-Distill-Llama-70B-abliterated-GGUF",
+  "downloads": 92057,
+  "likes": 0,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "text-generation",
+  "url": "https://huggingface.co/Thaurock-z/DeepSeek-R1-Distill-Llama-70B-abliterated-GGUF"
+ },
+ {
+  "id": "SC117/gemma-4-26B-A4B-it-qat-heretic-GGUF",
+  "downloads": 91782,
+  "likes": 64,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/SC117/gemma-4-26B-A4B-it-qat-heretic-GGUF"
+ },
+ {
+  "id": "mradermacher/Laguna-S-2.1-Uncensored-Heretic-i1-GGUF",
+  "downloads": 90427,
+  "likes": 1,
+  "license": "openmdw-1.1",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/mradermacher/Laguna-S-2.1-Uncensored-Heretic-i1-GGUF"
+ },
+ {
+  "id": "SassyDiffusion/Qwen3.6-35B-A3B-heretic-MTP-GGUF",
+  "downloads": 87956,
+  "likes": 8,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/SassyDiffusion/Qwen3.6-35B-A3B-heretic-MTP-GGUF"
+ },
+ {
+  "id": "bartowski/mlabonne_Qwen3-8B-abliterated-GGUF",
+  "downloads": 86782,
+  "likes": 46,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "text-generation",
+  "url": "https://huggingface.co/bartowski/mlabonne_Qwen3-8B-abliterated-GGUF"
+ },
+ {
+  "id": "mradermacher/DeepSeek-R1-Distill-Llama-70B-heretic-i1-GGUF",
+  "downloads": 86697,
+  "likes": 1,
+  "license": "mit",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/mradermacher/DeepSeek-R1-Distill-Llama-70B-heretic-i1-GGUF"
+ },
+ {
+  "id": "mradermacher/Swift-Qwen4-35B-A3B-Abliterated-i1-GGUF",
+  "downloads": 85141,
+  "likes": 8,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/mradermacher/Swift-Qwen4-35B-A3B-Abliterated-i1-GGUF"
+ },
+ {
+  "id": "mradermacher/Huihui-MiroThinker-v1.0-72B-abliterated-i1-GGUF",
+  "downloads": 84992,
+  "likes": 1,
+  "license": "mit",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/mradermacher/Huihui-MiroThinker-v1.0-72B-abliterated-i1-GGUF"
+ },
+ {
+  "id": "mradermacher/gpt-oss-120b-abliterated-GGUF",
+  "downloads": 84351,
+  "likes": 8,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/mradermacher/gpt-oss-120b-abliterated-GGUF"
+ },
+ {
+  "id": "lukey03/Qwen3.5-9B-abliterated-GGUF",
+  "downloads": 83839,
+  "likes": 140,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/lukey03/Qwen3.5-9B-abliterated-GGUF"
+ },
+ {
+  "id": "Solstice-AI/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NM-DAU-NVFP4",
+  "downloads": 83422,
+  "likes": 11,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/Solstice-AI/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NM-DAU-NVFP4"
+ },
+ {
+  "id": "AEON-7/Gemma-4-12B-it-AEON-Abliterated-MLX-8bit",
+  "downloads": 80958,
+  "likes": 13,
+  "license": "apache-2.0",
+  "format": "safetensors",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/AEON-7/Gemma-4-12B-it-AEON-Abliterated-MLX-8bit"
+ },
+ {
+  "id": "johnlockejrr/Swift-Qwen4-35B-A3B-Heretic-Basalt",
+  "downloads": 80666,
+  "likes": 15,
+  "license": "apache-2.0",
+  "format": "other",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/johnlockejrr/Swift-Qwen4-35B-A3B-Heretic-Basalt"
+ },
+ {
+  "id": "mradermacher/Qwen3.5-122B-A10B-abliterated-v1-i1-GGUF",
+  "downloads": 80586,
+  "likes": 3,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/mradermacher/Qwen3.5-122B-A10B-abliterated-v1-i1-GGUF"
+ },
+ {
+  "id": "mradermacher/Qwen3.5-9B-abliterated-GGUF",
+  "downloads": 80545,
+  "likes": 13,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/mradermacher/Qwen3.5-9B-abliterated-GGUF"
+ },
+ {
+  "id": "mradermacher/Laguna-S-2.1-Heretic-i1-GGUF",
+  "downloads": 79016,
+  "likes": 3,
+  "license": "openmdw-1.1",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/mradermacher/Laguna-S-2.1-Heretic-i1-GGUF"
+ },
+ {
+  "id": "llmfan46/Qwen3.5-9B-Ultra-Uncensored-Heretic-GGUF",
+  "downloads": 78920,
+  "likes": 81,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/llmfan46/Qwen3.5-9B-Ultra-Uncensored-Heretic-GGUF"
+ },
+ {
+  "id": "loetmacht/Swift-Qwen4-35B-A3B-Uncensored-Heretic-Basalt-UD-Q5_K_XL-Q8PLE",
+  "downloads": 78880,
+  "likes": 5,
+  "license": "apache-2.0",
+  "format": "other",
+  "task": "",
+  "url": "https://huggingface.co/loetmacht/Swift-Qwen4-35B-A3B-Uncensored-Heretic-Basalt-UD-Q5_K_XL-Q8PLE"
+ },
+ {
+  "id": "mradermacher/Mistral-Nemo-2407-12B-Thinking-Claude-Gemini-GPT5.2-Uncensored-HERETIC-GGUF",
+  "downloads": 78202,
+  "likes": 89,
+  "license": "unknown",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/mradermacher/Mistral-Nemo-2407-12B-Thinking-Claude-Gemini-GPT5.2-Uncensored-HERETIC-GGUF"
+ },
+ {
+  "id": "AEON-7/Gemma-4-31B-it-DECKARD-HERETIC-Uncensored-NVFP4",
+  "downloads": 76943,
+  "likes": 16,
+  "license": "apache-2.0",
+  "format": "safetensors",
+  "task": "text-generation",
+  "url": "https://huggingface.co/AEON-7/Gemma-4-31B-it-DECKARD-HERETIC-Uncensored-NVFP4"
+ },
+ {
+  "id": "AEON-7/Gemma-4-E4B-DECKARD-HERETIC-NVFP4",
+  "downloads": 76869,
+  "likes": 1,
+  "license": "apache-2.0",
+  "format": "safetensors",
+  "task": "text-generation",
+  "url": "https://huggingface.co/AEON-7/Gemma-4-E4B-DECKARD-HERETIC-NVFP4"
+ },
+ {
+  "id": "AEON-7/Gemma-4-31B-it-DECKARD-HERETIC-Uncensored-NVFP4-SVDQuant",
+  "downloads": 76660,
+  "likes": 4,
+  "license": "apache-2.0",
+  "format": "safetensors",
+  "task": "text-generation",
+  "url": "https://huggingface.co/AEON-7/Gemma-4-31B-it-DECKARD-HERETIC-Uncensored-NVFP4-SVDQuant"
+ },
+ {
+  "id": "AEON-7/Qwen3.6-35B-A3B-heretic-NVFP4",
+  "downloads": 76131,
+  "likes": 75,
+  "license": "apache-2.0",
+  "format": "safetensors",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/AEON-7/Qwen3.6-35B-A3B-heretic-NVFP4"
+ },
+ {
+  "id": "EternalDragon/G4-MeroMero-26B-A4B-Heretic2",
+  "downloads": 76095,
+  "likes": 1,
+  "license": "apache-2.0",
+  "format": "safetensors",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/EternalDragon/G4-MeroMero-26B-A4B-Heretic2"
+ },
+ {
+  "id": "yanauto/Inkling-2-Mini-heretic",
+  "downloads": 75890,
+  "likes": 7,
+  "license": "apache-2.0",
+  "format": "safetensors",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/yanauto/Inkling-2-Mini-heretic"
+ },
+ {
+  "id": "cbert33/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-FP8-KV-Calibrated",
+  "downloads": 75384,
+  "likes": 5,
+  "license": "apache-2.0",
+  "format": "safetensors",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/cbert33/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-FP8-KV-Calibrated"
+ },
+ {
+  "id": "prithivMLmods/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-MTP-GGUF",
+  "downloads": 71969,
+  "likes": 13,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/prithivMLmods/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-MTP-GGUF"
+ },
+ {
+  "id": "llmfan46/Laguna-S-2.1-Uncensored-Heretic-Vision-GGUF",
+  "downloads": 71630,
+  "likes": 2,
+  "license": "openmdw-1.1",
+  "format": "GGUF",
+  "task": "text-generation",
+  "url": "https://huggingface.co/llmfan46/Laguna-S-2.1-Uncensored-Heretic-Vision-GGUF"
+ },
+ {
+  "id": "Sakura721/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-GGUF",
+  "downloads": 70772,
+  "likes": 48,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/Sakura721/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-GGUF"
+ },
+ {
+  "id": "pottokao/Qwen-Image-2.1-Text-Encoder-Heretic-GGUF",
+  "downloads": 68320,
+  "likes": 375,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/pottokao/Qwen-Image-2.1-Text-Encoder-Heretic-GGUF"
+ },
+ {
+  "id": "bartowski/darkc0de_Muse-Glimmer-30B-heretic-GGUF",
+  "downloads": 67513,
+  "likes": 19,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/bartowski/darkc0de_Muse-Glimmer-30B-heretic-GGUF"
+ },
+ {
+  "id": "mradermacher/gemma-4-31B-it-heretic-GGUF",
+  "downloads": 65987,
+  "likes": 12,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/mradermacher/gemma-4-31B-it-heretic-GGUF"
+ },
+ {
+  "id": "SC117/Qwen3.6-35B-A3B-uncensored-heretic-Native-MTP-Preserved-APEX-GGUF",
+  "downloads": 64622,
+  "likes": 168,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/SC117/Qwen3.6-35B-A3B-uncensored-heretic-Native-MTP-Preserved-APEX-GGUF"
+ },
+ {
+  "id": "mradermacher/Llama3.3-8B-Instruct-Thinking-Heretic-Uncensored-Claude-4.5-Opus-High-Reasoning-i1-GGUF",
+  "downloads": 62737,
+  "likes": 111,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/mradermacher/Llama3.3-8B-Instruct-Thinking-Heretic-Uncensored-Claude-4.5-Opus-High-Reasoning-i1-GGUF"
+ },
+ {
+  "id": "mradermacher/gemma-4-31B-it-ARA-heretic-i1-GGUF",
+  "downloads": 62217,
+  "likes": 8,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/mradermacher/gemma-4-31B-it-ARA-heretic-i1-GGUF"
+ },
+ {
+  "id": "mradermacher/Qwen3-Coder-Next-Uncensored-Heretic-i1-GGUF",
+  "downloads": 62156,
+  "likes": 3,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/mradermacher/Qwen3-Coder-Next-Uncensored-Heretic-i1-GGUF"
+ },
+ {
+  "id": "DavidAU/Qwen3.8-40B-Ultimate-Heretic-Uncensored-Turbo-Brilliance-2.0-50x-NEO-GGUF",
+  "downloads": 60384,
+  "likes": 129,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/DavidAU/Qwen3.8-40B-Ultimate-Heretic-Uncensored-Turbo-Brilliance-2.0-50x-NEO-GGUF"
+ },
+ {
+  "id": "llmfan46/gemma-4-31B-it-uncensored-heretic-v2-GGUF",
+  "downloads": 60032,
+  "likes": 14,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/llmfan46/gemma-4-31B-it-uncensored-heretic-v2-GGUF"
+ },
+ {
+  "id": "mradermacher/Mistral-Nemo-2407-12B-Thinking-Claude-Gemini-GPT5.2-Uncensored-HERETIC-i1-GGUF",
+  "downloads": 59893,
+  "likes": 14,
+  "license": "unknown",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/mradermacher/Mistral-Nemo-2407-12B-Thinking-Claude-Gemini-GPT5.2-Uncensored-HERETIC-i1-GGUF"
+ },
+ {
+  "id": "llmfan46/gemma-4-Ortenzya-The-Creative-Wordsmith-31B-it-uncensored-heretic-GGUF",
+  "downloads": 59242,
+  "likes": 98,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/llmfan46/gemma-4-Ortenzya-The-Creative-Wordsmith-31B-it-uncensored-heretic-GGUF"
+ },
+ {
+  "id": "Rioky/Mistral-Small-4-119B-2603-heretic-i1-gguf",
+  "downloads": 59240,
+  "likes": 3,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/Rioky/Mistral-Small-4-119B-2603-heretic-i1-gguf"
+ },
+ {
+  "id": "mradermacher/Qwen3-Coder-Next-heretic-i1-GGUF",
+  "downloads": 58900,
+  "likes": 5,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/mradermacher/Qwen3-Coder-Next-heretic-i1-GGUF"
+ },
+ {
+  "id": "cvgro/Qwen4-35B-A3B-Heretic-GGUF",
+  "downloads": 58535,
+  "likes": 0,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/cvgro/Qwen4-35B-A3B-Heretic-GGUF"
+ },
+ {
+  "id": "mradermacher/Qwen3.5-9B-heretic-v2-GGUF",
+  "downloads": 56317,
+  "likes": 3,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/mradermacher/Qwen3.5-9B-heretic-v2-GGUF"
+ },
+ {
+  "id": "mradermacher/Qwen3.5-122B-A10B-heretic-i1-GGUF",
+  "downloads": 56123,
+  "likes": 18,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/mradermacher/Qwen3.5-122B-A10B-heretic-i1-GGUF"
+ },
+ {
+  "id": "OS-Software/Ternary-Bonsai-2.5-27B-Uncensored-Heretic-GGUF",
+  "downloads": 55996,
+  "likes": 14,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "text-generation",
+  "url": "https://huggingface.co/OS-Software/Ternary-Bonsai-2.5-27B-Uncensored-Heretic-GGUF"
+ },
+ {
+  "id": "pottokao/Qwen-Image-2.1-PE-I2I-Heretic-GGUF",
+  "downloads": 55984,
+  "likes": 50,
+  "license": "other",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/pottokao/Qwen-Image-2.1-PE-I2I-Heretic-GGUF"
+ },
+ {
+  "id": "llmfan46/MiniMax-M3-uncensored-heretic-aggressive-compressed-quants-pack-GGUF",
+  "downloads": 54380,
+  "likes": 18,
+  "license": "other",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/llmfan46/MiniMax-M3-uncensored-heretic-aggressive-compressed-quants-pack-GGUF"
+ },
+ {
+  "id": "AdelKazzaz/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF",
+  "downloads": 54024,
+  "likes": 1,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/AdelKazzaz/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF"
+ },
+ {
+  "id": "Delamain21/Qwen4-35B-A3B-Uncensored-Heretic-v3-NVFP4-Basalt",
+  "downloads": 53917,
+  "likes": 2,
+  "license": "apache-2.0",
+  "format": "other",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/Delamain21/Qwen4-35B-A3B-Uncensored-Heretic-v3-NVFP4-Basalt"
+ },
+ {
+  "id": "JoaoZaokk/Inkling-2-Mini-Heretic-GGUF",
+  "downloads": 53541,
+  "likes": 16,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/JoaoZaokk/Inkling-2-Mini-Heretic-GGUF"
+ },
+ {
+  "id": "mradermacher/Qwen4-35B-A3B-Uncensored-Heretic-v2-GGUF",
+  "downloads": 52718,
+  "likes": 5,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/mradermacher/Qwen4-35B-A3B-Uncensored-Heretic-v2-GGUF"
+ },
+ {
+  "id": "mradermacher/Qwen4-35B-A3B-ja-clean-Uncensored-Heretic-i1-GGUF",
+  "downloads": 51790,
+  "likes": 0,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/mradermacher/Qwen4-35B-A3B-ja-clean-Uncensored-Heretic-i1-GGUF"
+ },
+ {
+  "id": "reah74/Gemma-4-26B-A4B-it-ultra-uncensored-heretic-Basalt",
+  "downloads": 48830,
+  "likes": 2,
+  "license": "apache-2.0",
+  "format": "other",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/reah74/Gemma-4-26B-A4B-it-ultra-uncensored-heretic-Basalt"
+ },
+ {
+  "id": "llmfan46/Qwen3.8-27B-Uncensored-Heretic-Native-MTP-Preserved-v2-GGUF",
+  "downloads": 48639,
+  "likes": 9,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "image-text-to-text",
+  "url": "https://huggingface.co/llmfan46/Qwen3.8-27B-Uncensored-Heretic-Native-MTP-Preserved-v2-GGUF"
+ },
+ {
+  "id": "DavidAU/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf",
+  "downloads": 48380,
+  "likes": 241,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "text-generation",
+  "url": "https://huggingface.co/DavidAU/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf"
+ },
+ {
+  "id": "tuanlai001/H3-IMAGE-PE-HERETIC-NVFP4-COMFYUI",
+  "downloads": 47206,
+  "likes": 62,
+  "license": "other",
+  "format": "other",
+  "task": "text-generation",
+  "url": "https://huggingface.co/tuanlai001/H3-IMAGE-PE-HERETIC-NVFP4-COMFYUI"
+ },
+ {
+  "id": "mradermacher/CrucibleLab-L3.3-70B-Loki-V2.0-Heretic-Uncensored-i1-GGUF",
+  "downloads": 45614,
+  "likes": 2,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/mradermacher/CrucibleLab-L3.3-70B-Loki-V2.0-Heretic-Uncensored-i1-GGUF"
+ },
+ {
+  "id": "JMingo/gemma-4-E2B-it-ultra-uncensored-heretic-UD-GGUF",
+  "downloads": 45507,
+  "likes": 2,
+  "license": "apache-2.0",
+  "format": "GGUF",
+  "task": "",
+  "url": "https://huggingface.co/JMingo/gemma-4-E2B-it-ultra-uncensored-heretic-UD-GGUF"
+ }
+]
